@@ -56,16 +56,6 @@
 - Built 15+ reusable React/TypeScript components, **cutting redundant code by 30%**.
 - Implemented AWS S3 based certificate management, **reducing document processing errors by 90%**.
 
-### 📊 GitHub Statistics
-
-<!-- <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=malavikadara&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=malavikadara&layout=compact&theme=tokyonight&hide_border=true" />
-</p> -->
-
-### 🌱 Currently
-
-- Deepening my work on RAG evaluation, async FastAPI patterns, and deploying LLM apps on AWS.
 
 ### 🤝 Connect With Me
 

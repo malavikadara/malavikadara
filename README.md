@@ -48,7 +48,6 @@
 | [**FastAPI Microservice with JWT Auth**](https://github.com/malavikadara/fastapi-jwt-microservice) | Async REST APIs with OAuth2/JWT, role-based access, caching, and Pytest suite | FastAPI, SQLAlchemy, PostgreSQL, Redis, Pytest |
 | [**Full Stack App (React + FastAPI)**](https://github.com/malavikadara/react-fastapi-app) | End-to-end app with a React/TypeScript frontend consuming an OpenAPI-documented backend | React, TypeScript, FastAPI, PostgreSQL, Docker |
 
-> 💡 Each repo includes a README with setup steps, architecture notes, and API docs (Swagger UI).
 
 ### 💼 Professional Highlights
 

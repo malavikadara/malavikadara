@@ -39,15 +39,6 @@
   <img src="https://skillicons.dev/icons?i=python,fastapi,react,ts,js,html,css,graphql,postgres,mysql,redis,aws,docker,git,github" />
 </p>
 
-### 🚀 Featured Projects
-
-| Project | Description | Tech Stack |
-|---|---|---|
-| [**RAG Document Q&A Assistant**](https://github.com/malavikadara/rag-document-assistant) | Upload PDFs, chunk and embed them, and get grounded LLM answers with retrieved context | Python, FastAPI, LangChain, ChromaDB, OpenAI API, Docker |
-| [**FastAPI Microservice with JWT Auth**](https://github.com/malavikadara/fastapi-jwt-microservice) | Async REST APIs with OAuth2/JWT, role-based access, caching, and Pytest suite | FastAPI, SQLAlchemy, PostgreSQL, Redis, Pytest |
-| [**Full Stack App (React + FastAPI)**](https://github.com/malavikadara/react-fastapi-app) | End-to-end app with a React/TypeScript frontend consuming an OpenAPI-documented backend | React, TypeScript, FastAPI, PostgreSQL, Docker |
-
-
 
 ### 🤝 Connect With Me
 
